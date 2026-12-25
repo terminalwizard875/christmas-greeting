@@ -181,7 +181,16 @@ export function GreetingApp({
             <a href="#cards">Create a card</a>
             <a href="#top">Back to top</a>
           </nav>
-          <p className="cw-footer-credit">© 2026 Rejo. All rights reserved.</p>
+          <div className="cw-credit-box">
+            <span className="cw-credit-mark" aria-hidden="true">
+              <Sparkles className="h-3.5 w-3.5" />
+            </span>
+            <p className="cw-credit-line">
+              Created by <strong>terminalwizard875</strong> <span className="cw-credit-alias">aliased as</span>{" "}
+              <strong>Rejo Anto</strong>
+            </p>
+            <p className="cw-credit-copy">&copy; 2026 Rejo Anto. All rights reserved.</p>
+          </div>
         </div>
       </footer>
     </>

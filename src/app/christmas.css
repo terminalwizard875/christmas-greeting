@@ -2456,9 +2456,56 @@ textarea.cw-input {
   color: var(--cw-gold-2);
 }
 
-.cw-footer-credit {
-  margin-top: 1.4rem;
-  font-size: 0.75rem;
+.cw-credit-box {
+  margin: 1.6rem auto 0;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  max-width: 100%;
+  padding: 0.9rem 1.4rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(247, 198, 94, 0.28);
+  background:
+    radial-gradient(120% 140% at 50% 0%, rgba(247, 198, 94, 0.12), transparent 65%),
+    rgba(4, 19, 15, 0.55);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  text-align: center;
+}
+
+.cw-credit-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  margin-bottom: 0.15rem;
+  border-radius: 999px;
+  background: rgba(247, 198, 94, 0.14);
+  border: 1px solid rgba(247, 198, 94, 0.35);
+  color: var(--cw-gold-2);
+}
+
+.cw-credit-line {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: rgba(255, 247, 233, 0.72);
+}
+
+.cw-credit-line strong {
+  font-weight: 800;
+  color: var(--cw-gold-2);
+}
+
+.cw-credit-alias {
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cw-cream-faint);
+}
+
+.cw-credit-copy {
+  font-size: 0.7rem;
   letter-spacing: 0.04em;
   color: var(--cw-cream-faint);
 }
