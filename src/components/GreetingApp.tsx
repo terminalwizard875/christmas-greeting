@@ -5,12 +5,14 @@ import type { GreetingCardData } from "@/lib/greeting";
 import { Countdown } from "./Countdown";
 import { GreetingGenerator } from "./GreetingGenerator";
 import { MusicPlayer } from "./MusicPlayer";
+import { PhotoBooth } from "./PhotoBooth";
 import { WishGenerator } from "./WishGenerator";
 
 const NAV_ITEMS = [
   { href: "#top", label: "Home" },
   { href: "#cards", label: "Card" },
   { href: "#wishes", label: "Wish" },
+  { href: "#photo-booth", label: "Photo Booth" },
 ];
 
 export function GreetingApp({
@@ -171,6 +173,7 @@ export function GreetingApp({
 
         <GreetingGenerator shared={shared} />
         <WishGenerator viewerName={viewerName} />
+        <PhotoBooth />
       </main>
 
       <footer className="cw-footer">
@@ -183,6 +186,7 @@ export function GreetingApp({
           <nav className="cw-footer-links" aria-label="Footer">
             <a href="#cards">Create a card</a>
             <a href="#wishes">Make a wish</a>
+            <a href="#photo-booth">Photo booth</a>
             <a href="#top">Back to top</a>
           </nav>
           <div className="cw-credit-box">
