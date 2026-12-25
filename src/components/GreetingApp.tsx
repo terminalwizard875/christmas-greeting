@@ -2,7 +2,10 @@
 
 import { Gift, Mail, Snowflake, Sparkles, User } from "lucide-react";
 import type { GreetingCardData } from "@/lib/greeting";
+import { BucketList } from "./BucketList";
+import { ChristmasArcade } from "./ChristmasArcade";
 import { Countdown } from "./Countdown";
+import { FestiveSpiritQuiz } from "./FestiveSpiritQuiz";
 import { GreetingGenerator } from "./GreetingGenerator";
 import { MusicPlayer } from "./MusicPlayer";
 import { PhotoBooth } from "./PhotoBooth";
@@ -13,6 +16,9 @@ const NAV_ITEMS = [
   { href: "#cards", label: "Card" },
   { href: "#wishes", label: "Wish" },
   { href: "#photo-booth", label: "Photo Booth" },
+  { href: "#quiz", label: "Quiz" },
+  { href: "#bucket-list", label: "Bucket List" },
+  { href: "#arcade", label: "Arcade" },
 ];
 
 export function GreetingApp({
@@ -39,7 +45,7 @@ export function GreetingApp({
             <span className="cw-brand-name cw-display">Christmas Greeting</span>
           </a>
 
-          <nav className="hidden items-center gap-0.5 md:flex" aria-label="Sections">
+          <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Sections">
             {NAV_ITEMS.map((item) => (
               <a key={item.href} href={item.href} className="cw-nav-link">
                 {item.label}
@@ -174,6 +180,9 @@ export function GreetingApp({
         <GreetingGenerator shared={shared} />
         <WishGenerator viewerName={viewerName} />
         <PhotoBooth />
+        <FestiveSpiritQuiz />
+        <BucketList />
+        <ChristmasArcade />
       </main>
 
       <footer className="cw-footer">
@@ -187,6 +196,9 @@ export function GreetingApp({
             <a href="#cards">Create a card</a>
             <a href="#wishes">Make a wish</a>
             <a href="#photo-booth">Photo booth</a>
+            <a href="#quiz">Festive quiz</a>
+            <a href="#bucket-list">Bucket list</a>
+            <a href="#arcade">Christmas Arcade</a>
             <a href="#top">Back to top</a>
           </nav>
           <div className="cw-credit-box">
